@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> <!--icons library -->
+     <link rel="stylesheet" href="Style-Travel.css">
+    <title>Document</title>
+</head>
+<body>
+<div class="menu">
+     <header class="header">
+    <div class="top-bar">
+        <h2 class="name">WORLD CULTURES – КУЛТУРИ И ТРАДИЦИИ</h2>
+
+        <nav class="news-search">
+    <a href="news.html" class="news-link">Новини</a>
+
+   <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Търсене...">
+    <button class="btn" onclick="Search()">
+        <span>🔍︎</span> Търси 
+    </button>
+</div>
+</nav>
+    </div>
+</header>
+    </div>
+     <div class="menu-background">
+    <div class="pic">
+        <div class="text">
+    <h2 class="tekst-background">Приключения без граници </h2> 
+    
+        </div>
+    </div>
+        </div>
+    </div>
+    </div>
+    <div class="menu">
+    <div class="menu-1">
+        <a href="kursova.html" class="menu-link">Начало</a>
+        <a href="about-us.html" class="menu-link">За нас</a>
+        <a href="News.html" class="menu-link">Новини</a>
+        <a href="Travel.html" class="menu-link">Екскурзии</a>
+        <a href="Gallery.html" class="menu-link">Галерия</a>
+        <a href="Contacts.html" class="menu-link">Контакти</a>
+    </div>
+</div>
+    </div>
+<div class="title-con">
+    <h1 class="tours-title">Нашите екскурзии</h1>
+</div>
+
+
+<div class="tours">
+
+    <div class="tour">
+        <div class="pic-tour">
+            <img src="Snimki/rodopi.jpg" >
+        </div>
+        <div class="tour-info">
+            <h2>Уикенд в Родопите</h2>
+            <p>2 дни / 1 нощувка – Смолян и Широка лъка. Прекрасна природа и спокойствие.</p>
+            <p class="price">Цена от: 199 лв.</p>
+            <a href="#" class="btn-tour">Повече информация</a>
+        </div>
+    </div>
+
+    <div class="tour">
+        <div class="pic-tour">
+            <img src="Snimki/halkidiki.jpg" >
+        </div>
+        <div class="tour-info">
+            <h2>Почивка в Гърция – Халкидики</h2>
+            <p>5 дни / 4 нощувки. Море, слънце и комфортен хотел близо до плажа.</p>
+            <p class="price">Цена от: 510 лв.</p>
+            <a href="#" class="btn-tour">Повече информация</a>
+        </div>
+    </div>
+
+    <div class="tour">
+        <div class="pic-tour">
+            <img src="Snimki/plovdiv.jpg" >
+        </div>
+        <div class="tour-info">
+            <h2>Еднодневна екскурзия до Пловдив</h2>
+            <p>Посещение на Стария град, Античния театър и Капана.</p>
+            <p class="price">Цена от: 69,99 лв.</p>
+            <a href="#" class="btn-tour">Повече информация</a>
+        </div>
+    </div>
+
+    <div class="tour">
+        <div class="pic-tour">
+            <img src="Snimki/ri.jpg">
+        </div>
+        <div class="tour-info">
+            <h2>Рим – Вечният град</h2>
+            <p>4 дни / 3 нощувки. Колизеум, Ватикана и италианска кухня.</p>
+            <p class="price">Цена от: 867 лв.</p>
+            <a href="#" class="btn-tour">Повече информация</a>
+        </div>
+    </div>
+
+    <div class="tour">
+        <div class="pic-tour">
+            <img src="Snimki/kop2.jpg" >
+        </div>
+        <div class="tour-info">
+            <h2>Копривщица – история и традиции</h2>
+            <p>2 дни / 1 нощувка. Разходка из възрожденския град Копривщица, музеи, старинни къщи и майсторски занаяти.</p>
+            <p class="price">Цена от: 259 лв.</p>
+            <a href="#" class="btn-tour">Повече информация</a>
+        </div>
+    </div>
+
+</div>
+
+ 
+<footer class="site-footer">
+    <nav class="footer-nav">
+        <ul class="footer-cont">
+             <li class="footer-item"><a href="about-us.html">За нас</a></li>
+            <li class="footer-item"><a href="Contacts.html">Контакти</a></li>
+            <li class="footer-item"><a href="News.html">Новини</a></li>
+            <li class="footer-item"><a href="Gallery.html">Галерия</a></li> 
+            <p class="tekst-soc">Социални мрежи:</p>
+            <div class="socialni-mreji">
+	<a href="https://www.facebook.com/varna365" class="fa fa-facebook"></a>
+    <a href="https://www.instagram.com/varna365/" class="fa fa-instagram"></a>
+	 <a href="https://www.pinterest.com/" class="fa fa-pinterest"></a>
+	</div>
+        </ul>
+    </nav>
+
+    <p class="copyright">
+        ИУ – Варна © Ванина Коева 2025
+    </p>
+</footer>
+</body>
+<script>
+function Search() {
+    let input = document.getElementById('searchInput');
+    let query = input.value.trim();
+    if (query === "") {
+        alert("Моля, въведете дума за търсене!");
+        return;
+    }
+    alert("Търсене за: " + query);
+}
+document.getElementById('searchInput').addEventListener('keypress', function (e) {
+    if (e.key === 'Enter') 
+    {
+        Search();
+    }
+});
+</script>
+</html>
